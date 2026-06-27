@@ -1,0 +1,6 @@
+{
+  "name": "VoltxSMS Dialer Panel",
+  "description": "A professional dialer panel for VoltxSMS to manage mobile numbers, live OTP tracking, and seamless SMS forwarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
